@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Minimal Pomodoro
+Comment=A minimalist native Pomodoro timer
+Exec=minimal-pomodoro
+Icon=io.github.minimal.Pomodoro
+Terminal=false
+Categories=Utility;Clock;GTK;
+Keywords=pomodoro;timer;focus;productivity;
+StartupNotify=true
