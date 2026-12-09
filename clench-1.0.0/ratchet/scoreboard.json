@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "wS": 2.0,
+  "wC": 1.0,
+  "wD": 1.0,
+  "floor": {
+    "max_size_ratio": 1.03,
+    "max_comp_ratio": 1.0,
+    "max_decomp_ratio": 1.5
+  },
+  "min_size_bytes": 65536,
+  "min_time_sec": 0.05,
+  "pairs": 5,
+  "warmup_pairs": 1,
+  "min_margin": 0.01,
+  "noise_multiplier": 3.0,
+  "local_max_s": 1.03,
+  "local_max_c": 1.5,
+  "local_max_d": 1.5,
+  "max_rss_ratio": 1.25
+}

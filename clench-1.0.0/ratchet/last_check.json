@@ -1,0 +1,359 @@
+{
+  "verdict": "ACCEPT",
+  "src_sha256": "74fabe6df7e221e57f99eb4290960cbd4d9f9c1eb1b8c6d118d7b9a2b60c0865",
+  "noise": 0.00820023684933524,
+  "margin": 0.024600710548005722,
+  "all_scores": {
+    "S": 1.0,
+    "C": 0.9103713978392537,
+    "D": 1.010833318293634,
+    "score": 0.9202337409574668,
+    "max_s_f": 1.0,
+    "max_c_f": 1.0843820608256245,
+    "max_d_f": 1.0949893900299474,
+    "max_rss_a": 120096,
+    "max_rss_b": 95816,
+    "n_size": 20,
+    "n_comp": 17,
+    "n_decomp": 13
+  },
+  "holdout_scores": {
+    "S": 1.0,
+    "C": 0.9777522320826442,
+    "D": 1.0047539108688313,
+    "score": 0.9824003790457658,
+    "max_s_f": 1.0,
+    "max_c_f": 1.0843820608256245,
+    "max_d_f": 1.0385547624121032,
+    "max_rss_a": 120096,
+    "max_rss_b": 95816,
+    "n_size": 11,
+    "n_comp": 10,
+    "n_decomp": 9
+  },
+  "rss_ratio": 0.7978284039435118,
+  "floor": {
+    "size_ratio": 1.003904877392089,
+    "comp_ratio": 0.4476254807130254,
+    "decomp_ratio": 1.0288961988115033
+  },
+  "files": {
+    "dev/log_synth.txt": {
+      "split": "dev",
+      "name": "log_synth.txt",
+      "raw_size": 10394956,
+      "size_a": 1113266,
+      "size_b": 1113266,
+      "comp_a": 1.7580369999999998,
+      "comp_b": 1.817675,
+      "decomp_a": 1.2351590000000001,
+      "decomp_b": 1.352486,
+      "rss_a": 91052,
+      "rss_b": 91044
+    },
+    "dev/src_text.tar": {
+      "split": "dev",
+      "name": "src_text.tar",
+      "raw_size": 7157760,
+      "size_a": 1238152,
+      "size_b": 1238152,
+      "comp_a": 3.513242,
+      "comp_b": 3.1565060000000003,
+      "decomp_a": 0.078801,
+      "decomp_b": 0.077899,
+      "rss_a": 71708,
+      "rss_b": 71692
+    },
+    "dev/elf_x86.bin": {
+      "split": "dev",
+      "name": "elf_x86.bin",
+      "raw_size": 6809944,
+      "size_a": 1976322,
+      "size_b": 1976322,
+      "comp_a": 3.47234,
+      "comp_b": 3.365923,
+      "decomp_a": 0.122602,
+      "decomp_b": 0.126024,
+      "rss_a": 77088,
+      "rss_b": 77084
+    },
+    "dev/mixed_sub4k.bin": {
+      "split": "dev",
+      "name": "mixed_sub4k.bin",
+      "raw_size": 1052672,
+      "size_a": 535379,
+      "size_b": 535379,
+      "comp_a": 0.425569,
+      "comp_b": 0.427732,
+      "decomp_a": 0.00624,
+      "decomp_b": 0.006389,
+      "rss_a": 24180,
+      "rss_b": 24168
+    },
+    "dev/alt_4k_split.bin": {
+      "split": "dev",
+      "name": "alt_4k_split.bin",
+      "raw_size": 4194304,
+      "size_a": 2105079,
+      "size_b": 2105079,
+      "comp_a": 0.372612,
+      "comp_b": 0.381761,
+      "decomp_a": 0.016794999999999997,
+      "decomp_b": 0.016762,
+      "rss_a": 39836,
+      "rss_b": 39828
+    },
+    "dev/prime13.bin": {
+      "split": "dev",
+      "name": "prime13.bin",
+      "raw_size": 3900000,
+      "size_a": 1475239,
+      "size_b": 1475239,
+      "comp_a": 4.336067,
+      "comp_b": 2.562677,
+      "decomp_a": 0.097797,
+      "decomp_b": 0.096885,
+      "rss_a": 87320,
+      "rss_b": 49136
+    },
+    "dev/cyclic_text.txt": {
+      "split": "dev",
+      "name": "cyclic_text.txt",
+      "raw_size": 4080000,
+      "size_a": 3488,
+      "size_b": 3488,
+      "comp_a": 0.045523999999999995,
+      "comp_b": 0.045454999999999995,
+      "decomp_a": 0.027637000000000002,
+      "decomp_b": 0.027935,
+      "rss_a": 14160,
+      "rss_b": 14160
+    },
+    "dev/bf16_sim.bin": {
+      "split": "dev",
+      "name": "bf16_sim.bin",
+      "raw_size": 4194304,
+      "size_a": 2763529,
+      "size_b": 2763529,
+      "comp_a": 2.372349,
+      "comp_b": 1.0985090000000002,
+      "decomp_a": 0.048732,
+      "decomp_b": 0.046456,
+      "rss_a": 119144,
+      "rss_b": 42400
+    },
+    "dev/random.bin": {
+      "split": "dev",
+      "name": "random.bin",
+      "raw_size": 5000000,
+      "size_a": 5000066,
+      "size_b": 5000066,
+      "comp_a": 0.029969999999999997,
+      "comp_b": 0.029973,
+      "decomp_a": 0.016566,
+      "decomp_b": 0.016306,
+      "rss_a": 13572,
+      "rss_b": 13576
+    },
+    "holdout/h_access_log.jsonl": {
+      "split": "holdout",
+      "name": "h_access_log.jsonl",
+      "raw_size": 5539581,
+      "size_a": 502540,
+      "size_b": 502540,
+      "comp_a": 0.681919,
+      "comp_b": 0.6790529999999999,
+      "decomp_a": 0.510698,
+      "decomp_b": 0.5038429999999999,
+      "rss_a": 50076,
+      "rss_b": 50096
+    },
+    "holdout/h_numeric.csv": {
+      "split": "holdout",
+      "name": "h_numeric.csv",
+      "raw_size": 3445626,
+      "size_a": 734860,
+      "size_b": 734860,
+      "comp_a": 1.386648,
+      "comp_b": 1.40718,
+      "decomp_a": 0.9940579999999999,
+      "decomp_b": 1.007429,
+      "rss_a": 95816,
+      "rss_b": 95816
+    },
+    "holdout/h_sql_dump.sql": {
+      "split": "holdout",
+      "name": "h_sql_dump.sql",
+      "raw_size": 3718397,
+      "size_a": 393897,
+      "size_b": 393897,
+      "comp_a": 0.595628,
+      "comp_b": 0.5971310000000001,
+      "decomp_a": 0.44617199999999996,
+      "decomp_b": 0.450554,
+      "rss_a": 45344,
+      "rss_b": 45380
+    },
+    "holdout/h_src_text.tar": {
+      "split": "holdout",
+      "name": "h_src_text.tar",
+      "raw_size": 5703680,
+      "size_a": 831676,
+      "size_b": 831676,
+      "comp_a": 2.081906,
+      "comp_b": 2.078663,
+      "decomp_a": 0.056126999999999996,
+      "decomp_b": 0.05553999999999999,
+      "rss_a": 59552,
+      "rss_b": 59528
+    },
+    "holdout/h_elf_other.bin": {
+      "split": "holdout",
+      "name": "h_elf_other.bin",
+      "raw_size": 3808560,
+      "size_a": 956916,
+      "size_b": 956916,
+      "comp_a": 1.461851,
+      "comp_b": 1.585205,
+      "decomp_a": 0.061359,
+      "decomp_b": 0.060002999999999994,
+      "rss_a": 48704,
+      "rss_b": 48696
+    },
+    "holdout/h_bf16_dist2.bin": {
+      "split": "holdout",
+      "name": "h_bf16_dist2.bin",
+      "raw_size": 4194304,
+      "size_a": 2860880,
+      "size_b": 2860880,
+      "comp_a": 2.735183,
+      "comp_b": 2.062843,
+      "decomp_a": 0.07508799999999999,
+      "decomp_b": 0.077983,
+      "rss_a": 120096,
+      "rss_b": 41520
+    },
+    "holdout/h_precompressed.gz": {
+      "split": "holdout",
+      "name": "h_precompressed.gz",
+      "raw_size": 834162,
+      "size_a": 633946,
+      "size_b": 633946,
+      "comp_a": 0.267177,
+      "comp_b": 0.263876,
+      "decomp_a": 0.036309999999999995,
+      "decomp_b": 0.036220999999999996,
+      "rss_a": 22268,
+      "rss_b": 22276
+    },
+    "holdout/h_random.bin": {
+      "split": "holdout",
+      "name": "h_random.bin",
+      "raw_size": 3000000,
+      "size_a": 3000066,
+      "size_b": 3000066,
+      "comp_a": 0.019233999999999998,
+      "comp_b": 0.019124,
+      "decomp_a": 0.01049,
+      "decomp_b": 0.010478999999999999,
+      "rss_a": 12544,
+      "rss_b": 12544
+    },
+    "edge/edge_8m1.bin": {
+      "split": "edge",
+      "name": "edge_8m1.bin",
+      "raw_size": 8388609,
+      "size_a": 178,
+      "size_b": 178,
+      "comp_a": 0.041788,
+      "comp_b": 0.042079,
+      "decomp_a": 0.031997,
+      "decomp_b": 0.03234,
+      "rss_a": 13280,
+      "rss_b": 13272
+    },
+    "holdout/h_tinystories_int8.onnx": {
+      "split": "holdout",
+      "name": "h_tinystories_int8.onnx",
+      "raw_size": 12444818,
+      "size_a": 2590185,
+      "size_b": 2590185,
+      "comp_a": 3.274886,
+      "comp_b": 3.1921269999999997,
+      "decomp_a": 0.1553,
+      "decomp_b": 0.159716,
+      "rss_a": 78880,
+      "rss_b": 78876
+    },
+    "holdout/h_real_source.tar": {
+      "split": "holdout",
+      "name": "h_real_source.tar",
+      "raw_size": 9594880,
+      "size_a": 1833025,
+      "size_b": 1833025,
+      "comp_a": 3.286952,
+      "comp_b": 3.247484,
+      "decomp_a": 0.11529099999999999,
+      "decomp_b": 0.115603,
+      "rss_a": 89244,
+      "rss_b": 89228
+    },
+    "holdout/h_usr_include.tar": {
+      "split": "holdout",
+      "name": "h_usr_include.tar",
+      "raw_size": 28569600,
+      "size_a": 3866583,
+      "size_b": 3866583,
+      "comp_a": 10.106434,
+      "comp_b": 10.256844,
+      "decomp_a": 0.246975,
+      "decomp_b": 0.24632199999999999,
+      "rss_a": 81312,
+      "rss_b": 81328
+    }
+  },
+  "gates": {
+    "R1": {
+      "passed": true,
+      "detail": "g++ -O3 -Wall -Wextra -Werror OK (clang++ not installed)"
+    },
+    "R2": {
+      "passed": true,
+      "detail": "23/23 corpus + flags OK"
+    },
+    "R3": {
+      "passed": true,
+      "detail": "1T == 2T & repeat runs byte-identical"
+    },
+    "R8": {
+      "passed": true,
+      "detail": "random.bin: 5000066 <= 5000628; h_random.bin: 3000066 <= 3000428"
+    },
+    "R4": {
+      "passed": true,
+      "detail": "tests/test_clench.py 12/12 ASan+UBSan PASS"
+    },
+    "R5": {
+      "passed": true,
+      "detail": "12000 ASan+UBSan fuzz mutations (6 engines x 2000) 0 crash/hang/corruption"
+    },
+    "R6": {
+      "passed": true,
+      "detail": "pipe, grep, slice, --long, TUI, install.sh OK"
+    },
+    "R7": {
+      "passed": true,
+      "detail": "41 assertions in tests/test_clench.py (>= 30)"
+    },
+    "R9": {
+      "passed": true,
+      "detail": "Version strictly 1.0.0 across repo"
+    },
+    "R10": {
+      "passed": true,
+      "detail": "Clean (no corpus/manifest references)"
+    }
+  },
+  "fail_reasons": [],
+  "aa_attempts": 2
+}

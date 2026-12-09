@@ -1,0 +1,221 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "split": "dev",
+      "name": "log_synth.txt",
+      "relpath": "dev/log_synth.txt",
+      "size": 10394956,
+      "sha256": "2ab2eac6bd930cf1e81a5f7f7eac7f02a116e0b5cf7a77d9f6b094c86fe79699",
+      "note": "SPEC 4.1 exact"
+    },
+    {
+      "split": "dev",
+      "name": "src_text.tar",
+      "relpath": "dev/src_text.tar",
+      "size": 7157760,
+      "sha256": "410956be8c1042fc86e56651cd17da8cdfb90c6009eeb656814dcc57a5c31611",
+      "note": "system-dependent /usr/include/{linux,openssl}; same-machine relative only"
+    },
+    {
+      "split": "dev",
+      "name": "elf_x86.bin",
+      "relpath": "dev/elf_x86.bin",
+      "size": 6809944,
+      "sha256": "9bee109da0dce17a7c9eeaca9f420cc6770a9fe143b9382d73bd22fe59b21a5f",
+      "note": "copy of /usr/bin/python3.11"
+    },
+    {
+      "split": "dev",
+      "name": "mixed_sub4k.bin",
+      "relpath": "dev/mixed_sub4k.bin",
+      "size": 1052672,
+      "sha256": "5ca1709c4535775575c4c3a0f136524dbc514f38a99f4dcd6ecbe6788a3faaec",
+      "note": "recreated Sub-4KiB Mixed (1052672 B)"
+    },
+    {
+      "split": "dev",
+      "name": "alt_4k_split.bin",
+      "relpath": "dev/alt_4k_split.bin",
+      "size": 4194304,
+      "sha256": "af4b0564b7db04824bda9d8aef2e6f5683858b465a9f02a1b076a27ee0732e7d",
+      "note": "recreated 4KiB Alternating Split (4194304 B)"
+    },
+    {
+      "split": "dev",
+      "name": "prime13.bin",
+      "relpath": "dev/prime13.bin",
+      "size": 3900000,
+      "sha256": "3ac0d7ddc97be340b5413dc33cfae5a068cb78e3f2ffd8a623732a209ff995fb",
+      "note": "300000x 13B struct from test_clench.py"
+    },
+    {
+      "split": "dev",
+      "name": "cyclic_text.txt",
+      "relpath": "dev/cyclic_text.txt",
+      "size": 4080000,
+      "sha256": "0b6caeae96e52106f186b71d6deb38be7979201deb177988d4885510fa5e9191",
+      "note": "recreated Cyclic Rotated Text (4080000 B)"
+    },
+    {
+      "split": "dev",
+      "name": "bf16_sim.bin",
+      "relpath": "dev/bf16_sim.bin",
+      "size": 4194304,
+      "sha256": "6898b539f40ea76ce4acdce1995e5f06798a839565113dd10ecd4cf5adb01c10",
+      "note": "recreated BF16 AI Tensor Sim (4194304 B)"
+    },
+    {
+      "split": "dev",
+      "name": "random.bin",
+      "relpath": "dev/random.bin",
+      "size": 5000000,
+      "sha256": "7af9fe92029b50d803ac674ecfc5d7b460ea9a9741ec6bbf66892996fcbbb354",
+      "note": "5MB seeded random"
+    },
+    {
+      "split": "holdout",
+      "name": "h_access_log.jsonl",
+      "relpath": "holdout/h_access_log.jsonl",
+      "size": 5539581,
+      "sha256": "8cb68a38299d07ccb1b119398642d153cf5312bc878b1a9a41d20e0bf9b44ee8",
+      "note": "JSON-lines access log"
+    },
+    {
+      "split": "holdout",
+      "name": "h_numeric.csv",
+      "relpath": "holdout/h_numeric.csv",
+      "size": 3445626,
+      "sha256": "f24bb266dfa601386f00340aded85410efbc341617724375d3dd257b889ff0ea",
+      "note": "Numeric sensor CSV"
+    },
+    {
+      "split": "holdout",
+      "name": "h_sql_dump.sql",
+      "relpath": "holdout/h_sql_dump.sql",
+      "size": 3718397,
+      "sha256": "60bc629f16be9fbf76eb7fe902c01b575b4c5c9355c05d5aaed70fe58485f6c6",
+      "note": "SQL INSERT dump"
+    },
+    {
+      "split": "holdout",
+      "name": "h_src_text.tar",
+      "relpath": "holdout/h_src_text.tar",
+      "size": 5703680,
+      "sha256": "c018d130ab1b3f953d9a74a54efa346c4e2308f0e36548d5854779a95c3d18a2",
+      "note": "system-dependent /usr/lib/python3.11 subdirs"
+    },
+    {
+      "split": "holdout",
+      "name": "h_elf_other.bin",
+      "relpath": "holdout/h_elf_other.bin",
+      "size": 3808560,
+      "sha256": "1ab9526ea6fd6fd0c47495ec5dbd9c1c8594873869fdf630faa4425d04dd34b0",
+      "note": "copy of /usr/bin/perl"
+    },
+    {
+      "split": "holdout",
+      "name": "h_bf16_dist2.bin",
+      "relpath": "holdout/h_bf16_dist2.bin",
+      "size": 4194304,
+      "sha256": "b330b3c0c370108f73f1095385ac81d954e6ab356a8b206c941b4fe121706b7a",
+      "note": "BF16 alternate distribution"
+    },
+    {
+      "split": "holdout",
+      "name": "h_precompressed.gz",
+      "relpath": "holdout/h_precompressed.gz",
+      "size": 834162,
+      "sha256": "433be00f10e7452b41e8c3caa7781d3c808e6fd06aecc7ea8df95e8c8f107a47",
+      "note": "Pre-compressed gzip archive"
+    },
+    {
+      "split": "holdout",
+      "name": "h_random.bin",
+      "relpath": "holdout/h_random.bin",
+      "size": 3000000,
+      "sha256": "780b8ce246570463fbce5362c07507bb4e50c258d89c5cbb7e17ecf86839eddf",
+      "note": "3MB seeded random"
+    },
+    {
+      "split": "edge",
+      "name": "edge_0.bin",
+      "relpath": "edge/edge_0.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "note": "edge case 0 B"
+    },
+    {
+      "split": "edge",
+      "name": "edge_1.bin",
+      "relpath": "edge/edge_1.bin",
+      "size": 1,
+      "sha256": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "note": "edge case 1 B"
+    },
+    {
+      "split": "edge",
+      "name": "edge_3.bin",
+      "relpath": "edge/edge_3.bin",
+      "size": 3,
+      "sha256": "b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78",
+      "note": "edge case 3 B"
+    },
+    {
+      "split": "edge",
+      "name": "edge_4095.bin",
+      "relpath": "edge/edge_4095.bin",
+      "size": 4095,
+      "sha256": "f4b41fa8b02a184880e55ebc1eda52f02984ca082381fb2ea60a43647bc865cc",
+      "note": "edge case 4095 B"
+    },
+    {
+      "split": "edge",
+      "name": "edge_4096.bin",
+      "relpath": "edge/edge_4096.bin",
+      "size": 4096,
+      "sha256": "8caabf3c314e5e575aa35b09302378c937394cc26301d22bf522cd7d665cdc60",
+      "note": "edge case 4096 B"
+    },
+    {
+      "split": "edge",
+      "name": "edge_8m1.bin",
+      "relpath": "edge/edge_8m1.bin",
+      "size": 8388609,
+      "sha256": "0046b297d2e152fbc9bd5231fe2bda6f990ec21d53cde7c20322b4cb1e6522e9",
+      "note": "edge case 8388609 B"
+    },
+    {
+      "split": "holdout",
+      "name": "h_tinystories_int8.onnx",
+      "relpath": "holdout/h_tinystories_int8.onnx",
+      "size": 12444818,
+      "sha256": "3e374d5d8a24e5d5631e2bd63373f0dd7d9779da1acb766e1ff2894a39fd4012",
+      "note": "Real ONNX INT8 model (TinyStories-1M, user-provided)"
+    },
+    {
+      "split": "holdout",
+      "name": "h_system.log",
+      "relpath": "holdout/h_system.log",
+      "size": 29839,
+      "sha256": "07cafd0046e3e13534ffe97dac8a94bf25a065ad521be989ecdf4b286fba1fe6",
+      "note": "Real journalctl system.log (user-provided)"
+    },
+    {
+      "split": "holdout",
+      "name": "h_real_source.tar",
+      "relpath": "holdout/h_real_source.tar",
+      "size": 9594880,
+      "sha256": "a89357803f56d838bd7846340cafa0eeae83ccdbc1a809aa37a117bd5a480391",
+      "note": "Real multi-language source: stb(C/C++), click(Py), toml(Go), thiserror(Rust)"
+    },
+    {
+      "split": "holdout",
+      "name": "h_usr_include.tar",
+      "relpath": "holdout/h_usr_include.tar",
+      "size": 28569600,
+      "sha256": "d54820f5b9073c2537a4748ccdc708d890f9caf6cfa8026982e9f0b1b52847bb",
+      "note": "Real system C/C++ headers (/usr/include, >=10MB)"
+    }
+  ]
+}

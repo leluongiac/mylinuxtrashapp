@@ -1,0 +1,7 @@
+{
+  "cpu_model": "Intel(R) Xeon(R) 6985P-C",
+  "cpu_count": 2,
+  "mem_total_kb": 8138460,
+  "gxx_version": "g++ (Debian 12.2.0-14+deb12u1) 12.2.0",
+  "cxx_flags": "-O3 -std=c++17 -pthread -Wall -Wextra -Werror"
+}

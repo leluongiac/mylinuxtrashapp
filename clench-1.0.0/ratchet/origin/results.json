@@ -1,0 +1,615 @@
+{
+  "iter": 0,
+  "src_sha256": "943c29ac45e04f47f298bfc4d5d0c6d86c1143af169bee55bc038dd16cc9310d",
+  "machine": {
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8481C",
+    "cpu_count": 2,
+    "mem_total_kb": 8138456,
+    "gxx_version": "g++ (Debian 12.2.0-14+deb12u1) 12.2.0",
+    "cxx_flags": "-O3 -std=c++17 -pthread -Wall -Wextra -Werror"
+  },
+  "gates": {
+    "R1": {
+      "passed": true,
+      "detail": "g++ -O3 -Wall -Wextra -Werror OK (clang++ not installed)"
+    },
+    "R2": {
+      "passed": true,
+      "detail": "23/23 corpus + flags OK"
+    },
+    "R3": {
+      "passed": true,
+      "detail": "1T == 2T & repeat runs byte-identical"
+    },
+    "R4": {
+      "passed": true,
+      "detail": "tests/test_clench.py 12/12 ASan+UBSan PASS"
+    },
+    "R5": {
+      "passed": false,
+      "detail": "R5 SILENT CORRUPTION on long mut #65 (rc=0, wrong output)"
+    },
+    "R6": {
+      "passed": true,
+      "detail": "pipe, grep, slice, --long, TUI, install.sh OK"
+    },
+    "R7": {
+      "passed": true,
+      "detail": "41 assertions in tests/test_clench.py (>= 30)"
+    },
+    "R8": {
+      "passed": true,
+      "detail": "random.bin: 5000066 <= 5000628; h_random.bin: 3000066 <= 3000428"
+    },
+    "R9": {
+      "passed": true,
+      "detail": "Version strictly 1.0.0 across repo"
+    },
+    "R10": {
+      "passed": true,
+      "detail": "Clean (no corpus/manifest references)"
+    }
+  },
+  "aa_noise": 0.009857096815116595,
+  "aa_scores": {
+    "S": 1.0,
+    "C": 1.0065439436715111,
+    "D": 1.003291613013457,
+    "score": 1.0098570968151166,
+    "max_s_f": 1.0,
+    "max_c_f": 1.0354194205815639,
+    "max_d_f": 1.0487993758151668,
+    "max_rss_a": 120660,
+    "max_rss_b": 120644,
+    "n_size": 17,
+    "n_comp": 14,
+    "n_decomp": 11
+  },
+  "files": {
+    "dev/log_synth.txt": {
+      "split": "dev",
+      "name": "log_synth.txt",
+      "raw_size": 10394956,
+      "size_a": 1113266,
+      "size_b": 1113266,
+      "comp_a": 2.098007,
+      "comp_b": 2.06315,
+      "decomp_a": 1.545696,
+      "decomp_b": 1.621125,
+      "rss_a": 90976,
+      "rss_b": 90988
+    },
+    "dev/src_text.tar": {
+      "split": "dev",
+      "name": "src_text.tar",
+      "raw_size": 7157760,
+      "size_a": 1223283,
+      "size_b": 1223283,
+      "comp_a": 10.380366,
+      "comp_b": 10.276919999999999,
+      "decomp_a": 0.101852,
+      "decomp_b": 0.101822,
+      "rss_a": 96024,
+      "rss_b": 96032
+    },
+    "dev/elf_x86.bin": {
+      "split": "dev",
+      "name": "elf_x86.bin",
+      "raw_size": 6809944,
+      "size_a": 1967831,
+      "size_b": 1967831,
+      "comp_a": 12.290571,
+      "comp_b": 12.421225,
+      "decomp_a": 0.16027599999999997,
+      "decomp_b": 0.16055799999999998,
+      "rss_a": 94956,
+      "rss_b": 94952
+    },
+    "dev/mixed_sub4k.bin": {
+      "split": "dev",
+      "name": "mixed_sub4k.bin",
+      "raw_size": 1052672,
+      "size_a": 535379,
+      "size_b": 535379,
+      "comp_a": 0.561405,
+      "comp_b": 0.5604739999999999,
+      "decomp_a": 0.007532,
+      "decomp_b": 0.007548,
+      "rss_a": 24172,
+      "rss_b": 24168
+    },
+    "dev/alt_4k_split.bin": {
+      "split": "dev",
+      "name": "alt_4k_split.bin",
+      "raw_size": 4194304,
+      "size_a": 2103704,
+      "size_b": 2103704,
+      "comp_a": 0.419226,
+      "comp_b": 0.432036,
+      "decomp_a": 0.029205000000000002,
+      "decomp_b": 0.029767,
+      "rss_a": 39816,
+      "rss_b": 39828
+    },
+    "dev/prime13.bin": {
+      "split": "dev",
+      "name": "prime13.bin",
+      "raw_size": 3900000,
+      "size_a": 1475240,
+      "size_b": 1475240,
+      "comp_a": 9.207144,
+      "comp_b": 9.157059,
+      "decomp_a": 0.126876,
+      "decomp_b": 0.126906,
+      "rss_a": 120660,
+      "rss_b": 120644
+    },
+    "dev/cyclic_text.txt": {
+      "split": "dev",
+      "name": "cyclic_text.txt",
+      "raw_size": 4080000,
+      "size_a": 3488,
+      "size_b": 3488,
+      "comp_a": 0.049627,
+      "comp_b": 0.049804,
+      "decomp_a": 0.034950999999999996,
+      "decomp_b": 0.034762,
+      "rss_a": 14048,
+      "rss_b": 14144
+    },
+    "dev/bf16_sim.bin": {
+      "split": "dev",
+      "name": "bf16_sim.bin",
+      "raw_size": 4194304,
+      "size_a": 2763529,
+      "size_b": 2763529,
+      "comp_a": 2.606313,
+      "comp_b": 2.612641,
+      "decomp_a": 0.058773,
+      "decomp_b": 0.058281,
+      "rss_a": 119136,
+      "rss_b": 119136
+    },
+    "dev/random.bin": {
+      "split": "dev",
+      "name": "random.bin",
+      "raw_size": 5000000,
+      "size_a": 5000066,
+      "size_b": 5000066,
+      "comp_a": 0.038227,
+      "comp_b": 0.03807,
+      "decomp_a": 0.021199,
+      "decomp_b": 0.021377,
+      "rss_a": 13588,
+      "rss_b": 13588
+    },
+    "holdout/h_access_log.jsonl": {
+      "split": "holdout",
+      "name": "h_access_log.jsonl",
+      "raw_size": 5539581,
+      "size_a": 502540,
+      "size_b": 502540,
+      "comp_a": 0.85867,
+      "comp_b": 0.863158,
+      "decomp_a": 0.622517,
+      "decomp_b": 0.616726,
+      "rss_a": 50100,
+      "rss_b": 50096
+    },
+    "holdout/h_numeric.csv": {
+      "split": "holdout",
+      "name": "h_numeric.csv",
+      "raw_size": 3445626,
+      "size_a": 734860,
+      "size_b": 734860,
+      "comp_a": 1.7483919999999997,
+      "comp_b": 1.741843,
+      "decomp_a": 1.2082519999999999,
+      "decomp_b": 1.200557,
+      "rss_a": 95784,
+      "rss_b": 95792
+    },
+    "holdout/h_sql_dump.sql": {
+      "split": "holdout",
+      "name": "h_sql_dump.sql",
+      "raw_size": 3718397,
+      "size_a": 393897,
+      "size_b": 393897,
+      "comp_a": 0.717221,
+      "comp_b": 0.720955,
+      "decomp_a": 0.535022,
+      "decomp_b": 0.5399259999999999,
+      "rss_a": 45332,
+      "rss_b": 45336
+    },
+    "holdout/h_src_text.tar": {
+      "split": "holdout",
+      "name": "h_src_text.tar",
+      "raw_size": 5703680,
+      "size_a": 819912,
+      "size_b": 819912,
+      "comp_a": 6.305477,
+      "comp_b": 6.36383,
+      "decomp_a": 0.072572,
+      "decomp_b": 0.072736,
+      "rss_a": 112760,
+      "rss_b": 112760
+    },
+    "holdout/h_elf_other.bin": {
+      "split": "holdout",
+      "name": "h_elf_other.bin",
+      "raw_size": 3808560,
+      "size_a": 955775,
+      "size_b": 955775,
+      "comp_a": 5.694096,
+      "comp_b": 5.888172,
+      "decomp_a": 0.07904,
+      "decomp_b": 0.07916899999999999,
+      "rss_a": 60424,
+      "rss_b": 60508
+    },
+    "holdout/h_bf16_dist2.bin": {
+      "split": "holdout",
+      "name": "h_bf16_dist2.bin",
+      "raw_size": 4194304,
+      "size_a": 2860880,
+      "size_b": 2860880,
+      "comp_a": 3.1904150000000002,
+      "comp_b": 3.183771,
+      "decomp_a": 0.100675,
+      "decomp_b": 0.100467,
+      "rss_a": 120104,
+      "rss_b": 120092
+    },
+    "holdout/h_precompressed.gz": {
+      "split": "holdout",
+      "name": "h_precompressed.gz",
+      "raw_size": 834162,
+      "size_a": 633973,
+      "size_b": 633973,
+      "comp_a": 0.31697299999999995,
+      "comp_b": 0.3282,
+      "decomp_a": 0.048132,
+      "decomp_b": 0.048114000000000004,
+      "rss_a": 22260,
+      "rss_b": 22216
+    },
+    "holdout/h_random.bin": {
+      "split": "holdout",
+      "name": "h_random.bin",
+      "raw_size": 3000000,
+      "size_a": 3000066,
+      "size_b": 3000066,
+      "comp_a": 0.025235999999999998,
+      "comp_b": 0.025306,
+      "decomp_a": 0.013552,
+      "decomp_b": 0.013883,
+      "rss_a": 12416,
+      "rss_b": 12416
+    },
+    "edge/edge_8m1.bin": {
+      "split": "edge",
+      "name": "edge_8m1.bin",
+      "raw_size": 8388609,
+      "size_a": 178,
+      "size_b": 178,
+      "comp_a": 0.054671,
+      "comp_b": 0.054509999999999996,
+      "decomp_a": 0.05179,
+      "decomp_b": 0.051581999999999996,
+      "rss_a": 13264,
+      "rss_b": 13260
+    },
+    "holdout/h_tinystories_int8.onnx": {
+      "split": "holdout",
+      "name": "h_tinystories_int8.onnx",
+      "raw_size": 12444818,
+      "size_a": 2583398,
+      "size_b": 2583398,
+      "comp_a": 6.22,
+      "comp_b": 6.22,
+      "decomp_a": 0.41,
+      "decomp_b": 0.41,
+      "rss_a": 0,
+      "rss_b": 0
+    },
+    "holdout/h_real_source.tar": {
+      "split": "holdout",
+      "name": "h_real_source.tar",
+      "raw_size": 9594880,
+      "size_a": 1810501,
+      "size_b": 1810501,
+      "comp_a": 9.68,
+      "comp_b": 9.68,
+      "decomp_a": 0.18,
+      "decomp_b": 0.18,
+      "rss_a": 0,
+      "rss_b": 0
+    },
+    "holdout/h_usr_include.tar": {
+      "split": "holdout",
+      "name": "h_usr_include.tar",
+      "raw_size": 28569600,
+      "size_a": 3799642,
+      "size_b": 3799642,
+      "comp_a": 28.0,
+      "comp_b": 28.0,
+      "decomp_a": 0.24,
+      "decomp_b": 0.24,
+      "rss_a": 0,
+      "rss_b": 0
+    }
+  },
+  "reference_tools": {
+    "dev/log_synth.txt": {
+      "xz": {
+        "size": 1314360,
+        "comp_sec": 8.42
+      },
+      "gzip": {
+        "size": 1714136,
+        "comp_sec": 1.1500000000000004
+      },
+      "bzip2": {
+        "size": 1052282,
+        "comp_sec": 0.9299999999999999
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "dev/src_text.tar": {
+      "xz": {
+        "size": 1210404,
+        "comp_sec": 3.1700000000000004
+      },
+      "gzip": {
+        "size": 1577696,
+        "comp_sec": 0.3699999999999992
+      },
+      "bzip2": {
+        "size": 1306055,
+        "comp_sec": 0.5100000000000002
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "dev/elf_x86.bin": {
+      "xz": {
+        "size": 2022828,
+        "comp_sec": 2.92
+      },
+      "gzip": {
+        "size": 2615640,
+        "comp_sec": 1.1099999999999994
+      },
+      "bzip2": {
+        "size": 2519701,
+        "comp_sec": 0.7999999999999992
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "dev/mixed_sub4k.bin": {
+      "xz": {
+        "size": 539680,
+        "comp_sec": 0.27000000000000285
+      },
+      "gzip": {
+        "size": 542112,
+        "comp_sec": 0.029999999999997584
+      },
+      "bzip2": {
+        "size": 553590,
+        "comp_sec": 0.120000000000001
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "dev/alt_4k_split.bin": {
+      "xz": {
+        "size": 2130636,
+        "comp_sec": 0.8499999999999995
+      },
+      "gzip": {
+        "size": 2120080,
+        "comp_sec": 0.08000000000000185
+      },
+      "bzip2": {
+        "size": 2131371,
+        "comp_sec": 0.9399999999999997
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "dev/prime13.bin": {
+      "xz": {
+        "size": 1478840,
+        "comp_sec": 2.2799999999999976
+      },
+      "gzip": {
+        "size": 2089728,
+        "comp_sec": 0.4299999999999997
+      },
+      "bzip2": {
+        "size": 1923719,
+        "comp_sec": 0.36000000000000143
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "dev/cyclic_text.txt": {
+      "xz": {
+        "size": 956,
+        "comp_sec": 0.4600000000000013
+      },
+      "gzip": {
+        "size": 28004,
+        "comp_sec": 0.019999999999999574
+      },
+      "bzip2": {
+        "size": 4468,
+        "comp_sec": 0.9499999999999977
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "dev/bf16_sim.bin": {
+      "xz": {
+        "size": 2297864,
+        "comp_sec": 3.9700000000000024
+      },
+      "gzip": {
+        "size": 2944898,
+        "comp_sec": 0.389999999999997
+      },
+      "bzip2": {
+        "size": 2205630,
+        "comp_sec": 0.370000000000003
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "dev/random.bin": {
+      "xz": {
+        "size": 5000312,
+        "comp_sec": 1.930000000000002
+      },
+      "gzip": {
+        "size": 5000794,
+        "comp_sec": 0.1699999999999965
+      },
+      "bzip2": {
+        "size": 5021502,
+        "comp_sec": 0.6899999999999997
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "holdout/h_access_log.jsonl": {
+      "xz": {
+        "size": 571448,
+        "comp_sec": 2.790000000000002
+      },
+      "gzip": {
+        "size": 731809,
+        "comp_sec": 0.3399999999999963
+      },
+      "bzip2": {
+        "size": 461439,
+        "comp_sec": 0.6500000000000006
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "holdout/h_numeric.csv": {
+      "xz": {
+        "size": 887284,
+        "comp_sec": 2.260000000000002
+      },
+      "gzip": {
+        "size": 1168895,
+        "comp_sec": 0.8699999999999994
+      },
+      "bzip2": {
+        "size": 932918,
+        "comp_sec": 0.25
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "holdout/h_sql_dump.sql": {
+      "xz": {
+        "size": 434712,
+        "comp_sec": 2.1700000000000004
+      },
+      "gzip": {
+        "size": 664528,
+        "comp_sec": 0.35999999999999943
+      },
+      "bzip2": {
+        "size": 423710,
+        "comp_sec": 0.23999999999999688
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "holdout/h_src_text.tar": {
+      "xz": {
+        "size": 809192,
+        "comp_sec": 1.8800000000000063
+      },
+      "gzip": {
+        "size": 1330318,
+        "comp_sec": 0.8099999999999952
+      },
+      "bzip2": {
+        "size": 933103,
+        "comp_sec": 0.36999999999999944
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "holdout/h_elf_other.bin": {
+      "xz": {
+        "size": 965084,
+        "comp_sec": 1.340000000000005
+      },
+      "gzip": {
+        "size": 1280945,
+        "comp_sec": 0.8599999999999943
+      },
+      "bzip2": {
+        "size": 1159692,
+        "comp_sec": 0.2600000000000051
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "holdout/h_bf16_dist2.bin": {
+      "xz": {
+        "size": 2466176,
+        "comp_sec": 2.8099999999999987
+      },
+      "gzip": {
+        "size": 3334396,
+        "comp_sec": 0.4799999999999969
+      },
+      "bzip2": {
+        "size": 2581452,
+        "comp_sec": 0.38000000000000456
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "holdout/h_precompressed.gz": {
+      "xz": {
+        "size": 632904,
+        "comp_sec": 0.29999999999999494
+      },
+      "gzip": {
+        "size": 834329,
+        "comp_sec": 0.030000000000001137
+      },
+      "bzip2": {
+        "size": 726475,
+        "comp_sec": 0.10999999999999943
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "holdout/h_random.bin": {
+      "xz": {
+        "size": 3000212,
+        "comp_sec": 1.1300000000000041
+      },
+      "gzip": {
+        "size": 3000491,
+        "comp_sec": 0.0899999999999963
+      },
+      "bzip2": {
+        "size": 3013859,
+        "comp_sec": 0.4200000000000017
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    },
+    "edge/edge_8m1.bin": {
+      "xz": {
+        "size": 1392,
+        "comp_sec": 0.14000000000000346
+      },
+      "gzip": {
+        "size": 24474,
+        "comp_sec": 0.03999999999999915
+      },
+      "bzip2": {
+        "size": 1593,
+        "comp_sec": 2.059999999999997
+      },
+      "zstd": "ch\u01b0a \u0111o"
+    }
+  }
+}

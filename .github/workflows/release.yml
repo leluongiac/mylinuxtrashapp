@@ -1,0 +1,29 @@
+name: Auto Pack Full Repo & Release
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Compress entire repository to tightest tar.gz
+        run: |
+          tar --exclude='.git' --exclude='.github' --exclude='mylinuxtrashapp.tar.gz' -cvf - . | gzip -9 > mylinuxtrashapp.tar.gz
+
+      - name: Upload to GitHub Release
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: latest
+          name: Latest Build
+          files: mylinuxtrashapp.tar.gz
+          generate_release_notes: true
+
