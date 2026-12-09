@@ -1,0 +1,28 @@
+pkgname=pockube
+pkgver=1.0.0
+pkgrel=1
+pkgdesc="Native OpenGL 2x2 Rubik's Cube with optimal IDA* solver"
+arch=('x86_64' 'aarch64')
+url="https://github.com/example/pockube"
+license=('MIT')
+depends=('gcc-libs' 'glfw' 'hicolor-icon-theme' 'libglvnd')
+makedepends=('cmake' 'gcc' 'pkgconf')
+source=("${pkgname}-${pkgver}.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+    cmake -B build -S "${srcdir}/${pkgname}-${pkgver}" \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DENABLE_SANITIZERS=OFF \
+        -DENABLE_WERROR=OFF
+    cmake --build build
+}
+
+check() {
+    ctest --test-dir build --output-on-failure
+}
+
+package() {
+    DESTDIR="${pkgdir}" cmake --install build
+}

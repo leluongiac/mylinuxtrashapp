@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Pockube
+Comment=Native OpenGL 2x2 Rubik's Cube with optimal IDA* solver
+Exec=pockube
+Icon=pockube
+Terminal=false
+Categories=Game;LogicGame;
+Keywords=rubik;cube;puzzle;opengl;
